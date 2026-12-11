@@ -4,8 +4,8 @@ public class Hijo extends Padre {
 
 	private int juguetes;
 
-	public Hijo(int virtudes, int defectos, int juguetes) {
-		super(virtudes, defectos);
+	public Hijo(int virtudes, int defectos, int juguetes, String nombre) {
+		super(virtudes, defectos,nombre);
 		this.juguetes = juguetes;
 	}
 	
@@ -18,7 +18,7 @@ public class Hijo extends Padre {
 	@Override
 	public String toString() {
 		return "Hijo [virtudes= " + getVirtudes() + "]" + "Hijo [defectos= " + getDefectos() + "]" + "Hijo [juguetes= "
-				+ juguetes + ", totalAhorrado=" + getTotalAhorrado() +"]";
+				+ juguetes + ", totalAhorrado=" + getTotalAhorrado() +"]"+ ", nombrePadre= " + getNombre()+ "]";
 	}
 
 }

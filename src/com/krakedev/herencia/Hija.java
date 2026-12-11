@@ -2,8 +2,8 @@ package com.krakedev.herencia;
 
 public class Hija extends Padre {
 	
-	public Hija(int virtudes, int defectos) {
-		super(virtudes, defectos);
+	public Hija(int virtudes, int defectos, String nombre) {
+		super(virtudes, defectos, nombre);
 	}
 	
 	public void escucharOzzyOsbourne() {
@@ -12,7 +12,8 @@ public class Hija extends Padre {
 
 	@Override
 	public String toString() {
-		return "DEFECTOS: "+ getDefectos() + "VIRTUDES: "+ getVirtudes()+ ", totalAhorrado=" + getTotalAhorrado();
+		return "DEFECTOS: "+ getDefectos() + " ,VIRTUDES: "
+	+ getVirtudes()+ ", totalAhorrado=" + getTotalAhorrado()+ ", nombrePadre= " + getNombre()+ "]";
 	}
 	
 	

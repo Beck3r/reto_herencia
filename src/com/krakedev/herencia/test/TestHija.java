@@ -6,7 +6,7 @@ public class TestHija {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		Hija hija = new Hija(10,3);
+		Hija hija = new Hija(10,3, "Francisco");
 		
 		hija.escucharOzzyOsbourne();
 		
