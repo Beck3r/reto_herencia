@@ -12,7 +12,7 @@ public class Hijo extends Padre {
 	@Override
 	public String toString() {
 		return "Hijo [virtudes= " + getVirtudes() + "]" + "Hijo [defectos= " + getDefectos() + "]" + "Hijo [juguetes= "
-				+ juguetes + "]";
+				+ juguetes + ", totalAhorrado=" + getTotalAhorrado() +"]";
 	}
 
 }
